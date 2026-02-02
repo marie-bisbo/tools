@@ -43,7 +43,9 @@ int AddElement(void** arrayRef, void* element, size_t size)
 	return 1;
 }
 
+/*
 int main()
 {
 	return 0;
 }
+*/
